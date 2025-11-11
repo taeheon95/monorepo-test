@@ -31,6 +31,7 @@ __metadata:
   resolution: "@apps/service@workspace:apps/service"
   dependencies:
     "@eslint/js": "npm:^9.39.1"
+    "@packages/utils": "workspace:^"
     "@types/node": "npm:^24.10.0"
     "@types/react": "npm:^19.2.2"
     "@types/react-dom": "npm:^19.2.2"
@@ -463,6 +464,48 @@ __metadata:
   checksum: 10c0/c90935d5ce670c87b6b14fab04a965a3b8137e585f8b2a6257263bd7f97756dd736cb165bb470e5156a9e718ecd99413dccc54b1138c1a46d6ec7cf325982fe5
   languageName: node
   linkType: hard
+
+"@packages/components@workspace:packages/components":
+  version: 0.0.0-use.local
+  resolution: "@packages/components@workspace:packages/components"
+  dependencies:
+    "@eslint/js": "npm:^9.39.1"
+    "@types/node": "npm:^24.10.0"
+    "@types/react": "npm:^19.2.2"
+    "@types/react-dom": "npm:^19.2.2"
+    "@vitejs/plugin-react-swc": "npm:^4.2.1"
+    eslint: "npm:^9.39.1"
+    eslint-plugin-react-hooks: "npm:^5.2.0"
+    eslint-plugin-react-refresh: "npm:^0.4.24"
+    globals: "npm:^16.5.0"
+    react: "npm:^19.2.0"
+    react-dom: "npm:^19.2.0"
+    typescript: "npm:~5.9.3"
+    typescript-eslint: "npm:^8.46.3"
+    vite: "npm:^7.2.2"
+  languageName: unknown
+  linkType: soft
+
+"@packages/utils@workspace:^, @packages/utils@workspace:packages/utils":
+  version: 0.0.0-use.local
+  resolution: "@packages/utils@workspace:packages/utils"
+  dependencies:
+    "@eslint/js": "npm:^9.39.1"
+    "@types/node": "npm:^24.10.0"
+    "@types/react": "npm:^19.2.2"
+    "@types/react-dom": "npm:^19.2.2"
+    "@vitejs/plugin-react-swc": "npm:^4.2.1"
+    eslint: "npm:^9.39.1"
+    eslint-plugin-react-hooks: "npm:^5.2.0"
+    eslint-plugin-react-refresh: "npm:^0.4.24"
+    globals: "npm:^16.5.0"
+    react: "npm:^19.2.0"
+    react-dom: "npm:^19.2.0"
+    typescript: "npm:~5.9.3"
+    typescript-eslint: "npm:^8.46.3"
+    vite: "npm:^7.2.2"
+  languageName: unknown
+  linkType: soft
 
 "@polka/url@npm:^1.0.0-next.24":
   version: 1.0.0-next.29
