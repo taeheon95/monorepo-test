@@ -1,0 +1,22 @@
+{
+  "name": "monorepoo",
+  "private": true,
+  "packageManager": "yarn@4.11.0",
+  "scripts": {
+    "service": "yarn workspace @apps/service",
+    "calendar": "yarn workspace @apps/calendar",
+    "talk": "yarn workspace @apps/talk"
+  },
+  "workspaces": [
+    "apps/service",
+    "apps/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@vitest/ui": "^4.0.8",
+    "eslint": "^9.39.1",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.8"
+  }
+}
